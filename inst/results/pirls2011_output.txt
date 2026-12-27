@@ -1,0 +1,45 @@
+copyspiral data
+  3826 examinees, 166 classes, 12 booklets, 59 items used (15 dropped)
+  28781 incorrect responses; ability: 5 plausible values
+Booklet design check
+  jointly incorrect responses within class: 11,442 same-booklet, 37,272 different-booklet
+  informative classes: 141 (effective: 94.6)
+  booklets per item: 3 to 3
+  components separable: yes 
+Excess agreement on incorrect options among classmates
+                       component estimate      se    lower   upper    t    df      p
+            same booklet (total)  0.02237 0.00569  0.01113 0.03361 3.93 152.5 <0.001
+      shared (different booklet)  0.01526 0.00249  0.01034 0.02017 6.13 150.9 <0.001
+ copying-consistent (difference)  0.00711 0.00583 -0.00441 0.01864 1.22 154.5  0.112
+Chance agreement 0.444; 158 clusters; 5 ability draw(s); one-sided p-values
+between-class baseline: -0.000728 -0.00134  kappa: 0.0132 
+   user  system elapsed 
+  7.449   0.008   7.481 
+Two-component distractor model (marginal maximum likelihood, Cox-Reid adjusted)
+                            component variance      se     sd     LR      p
+                       shared (class)  0.10067 0.01793 0.3173 77.379 <0.001
+ copying-consistent (class x booklet)  0.04547 0.04110 0.2132  2.548 0.0552
+p: boundary likelihood-ratio tests (50:50 mixture of chi-square 0 and 1)
+       none      shared        both 
+-26631.7203 -26598.8543 -26599.1159 
+  component   variance         se        sd        LR            p
+1    shared 0.10067479 0.01792724 0.3172929 77.378903 7.055723e-19
+2   booklet 0.04546803 0.04110385 0.2132323  2.548325 5.520561e-02
+  component   variance         se        sd        LR            p
+1    shared 0.10067456 0.01792725 0.3172925 77.378817 7.056030e-19
+2   booklet 0.04546834 0.04110380 0.2132331  2.548379 5.520374e-02
+  component   variance         se        sd        LR            p
+1    shared 0.09892327 0.01746173 0.3145207 76.889134 9.041466e-19
+2   booklet 0.05075285 0.03924430 0.2252839  3.305131 3.453192e-02
+Excess agreement on incorrect options among classmates
+                       component estimate     se   lower  upper    t    df      p
+            same booklet (total)   0.0234 0.0057  0.0121 0.0348 4.08 153.2 <0.001
+      shared (different booklet)   0.0159 0.0025  0.0110 0.0208 6.40 151.0 <0.001
+ copying-consistent (difference)   0.0076 0.0059 -0.0041 0.0192 1.28 154.6  0.101
+Chance agreement 0.441; 158 clusters; 5 ability draw(s); one-sided p-values
+Excess agreement on incorrect options among classmates
+                       component estimate     se   lower  upper    t    df      p
+            same booklet (total)   0.0222 0.0057  0.0109 0.0334 3.89 150.0 <0.001
+      shared (different booklet)   0.0152 0.0025  0.0102 0.0202 6.04 138.9 <0.001
+ copying-consistent (difference)   0.0069 0.0059 -0.0046 0.0185 1.18 152.8  0.119
+Chance agreement 0.445; 158 clusters; 5 ability draw(s); one-sided p-values

@@ -1,0 +1,47 @@
+Package: copyspiral
+Type: Package
+Title: Separating Shared Instruction from Copying with Spiraled Test
+        Booklets
+Version: 0.1.0
+Authors@R: c(
+    person("M.", "Badrun", role = "aut", email = "mbadrun@umpri.ac.id",
+        comment = c(ORCID = "0009-0009-4399-9823")),
+    person("Azmi", "Fitrisia", role = "aut", email = "azmifitrisia@fis.unp.ac.id",
+        comment = c(ORCID = "0000-0002-4230-4921")),
+    person("Jumardi", "Budiman", role = "aut", email = "jumardib@fkip.untan.ac.id",
+        comment = c(ORCID = "0000-0002-0115-0591")),
+    person("Tri Zahra", "Ningsih", role = c("aut", "cre"),
+        email = "trizahra.2023@student.uny.ac.id",
+        comment = c(ORCID = "0000-0002-2544-9627")),
+    person("Dalman", role = "aut", email = "dalman.bangka@gmail.com",
+        comment = c(ORCID = "0000-0002-3047-0279")),
+    person("Agus", "Trilaksana", role = "aut", email = "agustrilaksana@unesa.ac.id",
+        comment = c(ORCID = "0009-0007-8087-9973")))
+Description: Classmates may choose the same incorrect options because they were
+    taught together or because they copied. When booklets are spiraled within
+    classes, classmates who took different booklets reveal the first source and
+    classmates who took the same booklet reveal both. The package fits a
+    two-component multinomial logit model for distractor choice by marginal
+    maximum likelihood, with a class component and a class-by-booklet component,
+    and tests the latter with a boundary likelihood-ratio test. It also provides
+    a cluster-robust pairwise concordance estimator that accepts plausible
+    values, checks whether a booklet design identifies the two components, and
+    simulates power on an observed design.
+URL: https://github.com/copyspiral/copyspiral
+BugReports: https://github.com/copyspiral/copyspiral/issues
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: graphics, stats
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+LazyData: true
+NeedsCompilation: yes
+Packaged: 2026-12-27 10:41:52 UTC; root
+Author: M. Badrun [aut] (<https://orcid.org/0009-0009-4399-9823>),
+  Azmi Fitrisia [aut] (<https://orcid.org/0000-0002-4230-4921>),
+  Jumardi Budiman [aut] (<https://orcid.org/0000-0002-0115-0591>),
+  Tri Zahra Ningsih [aut, cre] (<https://orcid.org/0000-0002-2544-9627>),
+  Dalman [aut] (<https://orcid.org/0000-0002-3047-0279>),
+  Agus Trilaksana [aut] (<https://orcid.org/0009-0007-8087-9973>)
+Maintainer: Tri Zahra Ningsih <trizahra.2023@student.uny.ac.id>

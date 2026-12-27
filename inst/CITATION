@@ -1,0 +1,5 @@
+bibentry("Manual", title = "copyspiral: Separating Shared Instruction from Copying with Spiraled Test Booklets",
+  author = c(person("M.", "Badrun"), person("Azmi", "Fitrisia"), person("Jumardi", "Budiman"),
+    person("Tri Zahra", "Ningsih"), person("Dalman"),
+    person("Agus", "Trilaksana")), year = "2026", note = "R package version 0.1.0",
+  url = "https://github.com/copyspiral/copyspiral")
