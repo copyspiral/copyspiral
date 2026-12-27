@@ -10,13 +10,15 @@ Authors@R: c(
         comment = c(ORCID = "0009-0000-6349-3189")),
     person("Jumardi", "Budiman", role = "aut", email = "jumardib@fkip.untan.ac.id",
         comment = c(ORCID = "0000-0002-0115-0591")),
-    person("Tri Zahra", "Ningsih", role = c("aut", "cre"),
-        email = "trizahra.2023@student.uny.ac.id",
-        comment = c(ORCID = "0000-0002-2544-9627")),
+    person("Surya Aymanda", "Nababan", role = "aut", email = "surya-aymanda@fkip.uisu.ac.id",
+        comment = c(ORCID = "0000-0002-3644-758X")),
     person("Dalman", role = "aut", email = "dalman.bangka@gmail.com",
         comment = c(ORCID = "0000-0002-3047-0279")),
     person("Agus", "Trilaksana", role = "aut", email = "agustrilaksana@unesa.ac.id",
-        comment = c(ORCID = "0009-0007-8087-9973")))
+        comment = c(ORCID = "0009-0007-8087-9973")),
+    person("Tri Zahra", "Ningsih", role = c("aut", "cre"),
+        email = "trizahra.2023@student.uny.ac.id",
+        comment = c(ORCID = "0000-0002-2544-9627")))
 Description: Classmates may choose the same incorrect options because they were
     taught together or because they copied. When booklets are spiraled within
     classes, classmates who took different booklets reveal the first source and
@@ -37,11 +39,12 @@ Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
 LazyData: true
 NeedsCompilation: yes
-Packaged: 2026-12-27 12:55:22 UTC; root
+Packaged: 2026-12-27 13:22:23 UTC; root
 Author: M. Badrun [aut] (<https://orcid.org/0009-0009-4399-9823>),
   Azmi Fitrisia [aut] (<https://orcid.org/0009-0000-6349-3189>),
   Jumardi Budiman [aut] (<https://orcid.org/0000-0002-0115-0591>),
-  Tri Zahra Ningsih [aut, cre] (<https://orcid.org/0000-0002-2544-9627>),
+  Surya Aymanda Nababan [aut] (<https://orcid.org/0000-0002-3644-758X>),
   Dalman [aut] (<https://orcid.org/0000-0002-3047-0279>),
-  Agus Trilaksana [aut] (<https://orcid.org/0009-0007-8087-9973>)
+  Agus Trilaksana [aut] (<https://orcid.org/0009-0007-8087-9973>),
+  Tri Zahra Ningsih [aut, cre] (<https://orcid.org/0000-0002-2544-9627>)
 Maintainer: Tri Zahra Ningsih <trizahra.2023@student.uny.ac.id>
