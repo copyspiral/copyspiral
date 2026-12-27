@@ -7,7 +7,7 @@ Authors@R: c(
     person("M.", "Badrun", role = "aut", email = "mbadrun@umpri.ac.id",
         comment = c(ORCID = "0009-0009-4399-9823")),
     person("Azmi", "Fitrisia", role = "aut", email = "azmifitrisia@fis.unp.ac.id",
-        comment = c(ORCID = "0000-0002-4230-4921")),
+        comment = c(ORCID = "0009-0000-6349-3189")),
     person("Jumardi", "Budiman", role = "aut", email = "jumardib@fkip.untan.ac.id",
         comment = c(ORCID = "0000-0002-0115-0591")),
     person("Tri Zahra", "Ningsih", role = c("aut", "cre"),
@@ -37,9 +37,9 @@ Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
 LazyData: true
 NeedsCompilation: yes
-Packaged: 2026-12-27 10:41:52 UTC; root
+Packaged: 2026-12-27 12:55:22 UTC; root
 Author: M. Badrun [aut] (<https://orcid.org/0009-0009-4399-9823>),
-  Azmi Fitrisia [aut] (<https://orcid.org/0000-0002-4230-4921>),
+  Azmi Fitrisia [aut] (<https://orcid.org/0009-0000-6349-3189>),
   Jumardi Budiman [aut] (<https://orcid.org/0000-0002-0115-0591>),
   Tri Zahra Ningsih [aut, cre] (<https://orcid.org/0000-0002-2544-9627>),
   Dalman [aut] (<https://orcid.org/0000-0002-3047-0279>),
